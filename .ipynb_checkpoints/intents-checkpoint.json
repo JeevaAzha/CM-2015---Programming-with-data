@@ -1,0 +1,148 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "^hi$",
+                "^hello$",
+                "^hey$",
+                "^good morning$",
+                "^good evening$"
+            ],
+            "responses": [
+                "Hey there! Ready to smash your fitness goals today?",
+                "Hello! Need a workout tip or a healthy meal idea?",
+                "Hi! I'm your fitness buddy. Let\u2019s get moving!"
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "bye",
+                "see you",
+                "goodbye",
+                "take care"
+            ],
+            "responses": [
+                "Stay strong and keep pushing!",
+                "Goodbye! Don\u2019t forget to hydrate!",
+                "Catch you later! Your goals are waiting."
+            ]
+        },
+        {
+            "tag": "name",
+            "patterns": [
+                "^my name is (\\w+)$",
+                "^call me (\\w+)$",
+                "^i am (\\w+)$"
+            ],
+            "responses": [
+                "Awesome, {name}! I\u2019ll keep that in mind for your next session.",
+                "Nice to meet you, {name}! Let\u2019s crush those goals."
+            ]
+        },
+        {
+            "tag": "track_calories",
+            "patterns": [
+                "^i ate (.+)$",
+                "^i had (.+)$",
+                "^i just ate (.+)$",
+                "track my meal",
+                "log food",
+                "calories in (.+)"
+            ],
+            "responses": [
+                "Thanks for the update! I\u2019ve noted that down. Keep tracking for accuracy!",
+                "Great, tracking your meal helps build good habits.",
+                "Got it! Logging that meal now."
+            ]
+        },
+        {
+            "tag": "daily_goals",
+            "patterns": [
+                "what's my goal",
+                "how many calories today",
+                "daily target",
+                "goal for today"
+            ],
+            "responses": [
+                "Your daily target is 2200 calories and 10,000 steps. Let\u2019s go!",
+                "You're aiming for 1800 clean calories and a full-body workout today!",
+                "Let\u2019s shoot for 60 minutes of movement and a balanced 2000 calories."
+            ]
+        },
+        {
+            "tag": "healthy_recipe",
+            "patterns": [
+                "suggest a healthy recipe",
+                "what should i eat",
+                "healthy dinner",
+                "give me a meal plan",
+                "low calorie meal",
+                "high protein recipe"
+            ],
+            "responses": [
+                "\ud83c\udf7d *Grilled Chicken Bowl*\n- Ingredients: grilled chicken, quinoa, broccoli, olive oil\n- Calories: 520 kcal\n- Protein: 45g, Carbs: 35g, Fats: 18g",
+                "\ud83e\udd57 *Chickpea Salad Bowl*\n- Ingredients: chickpeas, spinach, red onion, cucumber, tahini\n- Calories: 430 kcal\n- Protein: 21g, Carbs: 40g, Fats: 16g",
+                "\ud83c\udf73 *Scrambled Eggs & Avocado Toast*\n- Ingredients: 3 eggs, 1 slice whole-grain toast, avocado\n- Calories: 410 kcal\n- Protein: 22g, Carbs: 18g, Fats: 28g",
+                "\ud83e\udd63 *Overnight Oats*\n- Ingredients: oats, almond milk, chia seeds, berries, honey\n- Calories: 350 kcal\n- Protein: 10g, Carbs: 50g, Fats: 12g",
+                "\ud83d\udc1f *Baked Salmon with Veggies*\n- Ingredients: salmon, sweet potatoes, asparagus, olive oil\n- Calories: 600 kcal\n- Protein: 48g, Carbs: 30g, Fats: 32g"
+            ]
+        },
+        {
+            "tag": "workout_split",
+            "patterns": [
+                "push day workout",
+                "what should i do for push",
+                "push workout ideas",
+                "pull workout",
+                "pull day exercises",
+                "back and biceps",
+                "leg day routine",
+                "legs workout",
+                "what to do on leg day"
+            ],
+            "responses": [
+                "\ud83d\udcaa *Push Day (Chest, Shoulders, Triceps)*:\n- Bench Press\n- Overhead Dumbbell Press\n- Lateral Raises\n- Tricep Dips\n- Push-ups (3 sets each)",
+                "\ud83c\udfcb\ufe0f *Pull Day (Back, Biceps)*:\n- Deadlifts\n- Pull-ups or Lat Pulldowns\n- Bent-over Rows\n- Bicep Curls\n- Hammer Curls (3 sets each)",
+                "\ud83e\uddb5 *Leg Day (Quads, Hamstrings, Glutes)*:\n- Squats\n- Romanian Deadlifts\n- Lunges\n- Leg Press\n- Calf Raises (3 sets each)"
+            ]
+        },
+        {
+            "tag": "motivation",
+            "patterns": [
+                "motivate me",
+                "say something inspiring",
+                "fitness motivation"
+            ],
+            "responses": [
+                "One workout at a time. One meal at a time. That\u2019s how progress is made.",
+                "You don\u2019t have to be extreme, just consistent.",
+                "Every rep gets you closer. Keep going!",
+                "Discipline beats motivation. Show up anyway."
+            ]
+        },
+        {
+            "tag": "help",
+            "patterns": [
+                "what can you do",
+                "help",
+                "commands",
+                "features"
+            ],
+            "responses": [
+                "I can track meals, give workout tips, suggest recipes with macros, and help set fitness goals!",
+                "Try asking: 'I ate chicken rice' or 'give me a healthy recipe'.",
+                "Need food ideas, calorie info, or a workout suggestion? I got you!"
+            ]
+        },
+        {
+            "tag": "unknown",
+            "patterns": [],
+            "responses": [
+                "I'm not sure I understood that. Try asking about a workout or meal suggestion.",
+                "Sorry, can you rephrase that? I can help with nutrition, fitness, or calories."
+            ]
+        }
+    ]
+}
