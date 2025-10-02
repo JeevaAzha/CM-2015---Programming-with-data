@@ -27,10 +27,11 @@ It demonstrates natural language processing (NLP) concepts through a simple Q&A 
    ```bash
    git clone git@github.com:JeevaAzha/CM2015-FITBOT.git
    cd CM2015-FITBOT
-2. Open the notebook   
+2. **Open the notebook**
+```bash
 jupyter notebook FitBot.ipynb
 
-3. Run the cells in order to start interacting with FITBOT.
+4. Run the cells in order to start interacting with FITBOT.
 
 📌 Notes
 
