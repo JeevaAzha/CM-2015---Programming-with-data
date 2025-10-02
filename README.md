@@ -30,6 +30,7 @@ It demonstrates natural language processing (NLP) concepts through a simple Q&A 
 2. **Open the notebook**
 ```bash
 jupyter notebook FitBot.ipynb
+```
 
 4. Run the cells in order to start interacting with FITBOT.
 
